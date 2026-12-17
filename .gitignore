@@ -1,0 +1,8 @@
+node_modules/
+.env
+*.log
+.vercel/
+build/
+.dart_tool/
+*.jks
+key.properties
